@@ -15,7 +15,7 @@ tags: [律藏, 戒律, 僧团制度, 波罗提木叉, 缘起法, 佛法寿命, �
 > 
 > 为什么？因为“律”，就是“法”，“法”，就是“律”。世尊的教法被称为“法-律”（Dhamma-Vinaya）。如果说“法”是止息烦恼的内科药方，那么“律”就是隔绝病毒、创造无菌环境的外部防护服。没有“法”，修行就没有方向；没有“律”，修行者就会被世俗的洪流瞬间吞没。
 > 
-> 每一条学处（戒律），都不是佛陀凭空捏造的教条，而是建立在**缘起法**之上的因果干预。佛陀如同最顶级的心理学家与社会学家，通过洞察人性中的贪瞋痴，在烦恼尚未彻底爆发前，用一条条“学处”筑起防波堤。当你遵守“舍堕”交出多余财物时，你不仅是在守规矩，你是在物理上切断“贪心”生起的助缘；当你遵守“众学”威仪时，你是在培养微细的“正念”。**守戒的当下，就是在修法。**
+> 每一条学处（戒律），都不是佛陀凭空捏造的教条，而是建立在**缘起法**之上的因果干预。佛陀如同最顶级的心理学家与社会学家，通过洞察人性中的贪嗔痴，在烦恼尚未彻底爆发前，用一条条“学处”筑起防波堤。当你遵守“舍堕”交出多余财物时，你不仅是在守规矩，你是在物理上切断“贪心”生起的助缘；当你遵守“众学”威仪时，你是在培养微细的“正念”。**守戒的当下，就是在修法。**
 > 
 > 本导读将带您以前所未有的深度，潜入这座由世尊亲自设计的伟大社会学与心理学建筑——《律藏》。从个人解脱的《分别》（戒本），到僧团制度的《大品》与《小品》，再到诠释学的《附随》，您将看到一个理性、慈悲、严密且充满人情味的觉悟者共同体，是如何跨越两千五百年，将正法完好无损地传递到我们手中的。
 
@@ -40,22 +40,22 @@ tags: [律藏, 戒律, 僧团制度, 波罗提木叉, 缘起法, 佛法寿命, �
 
 “僧残”（Saṃghādisesa）是第二严重的罪行。犯此罪者，就像人受了重伤只剩下一口气（残），但他并没有死。他需要通过在僧团中经历严格的“别住”（隔离考察）、“摩那埵”（意喜服役）、并在二十位比丘面前作“出罪”羯磨，才能恢复清净。
 
-[BV 2 僧残篇 (Saṃghādisesakaṇḍa)](/vinaya/bv/kanda-02-sanghadisesa/) 的十三条戒，极其深刻地反映了人性的灰色地带：
+[BV 2 僧残篇 (Saṃghādisesakaṇḍa)](/vinaya/bv/kanda-02-sanghadisesa/bv-02-01-sukkavissatthi/) 的十三条戒，极其深刻地反映了人性的灰色地带：
 *   **微细情欲的管控**：如 [BV 2.1 僧残一：故泄不净](/vinaya/bv/kanda-02-sanghadisesa/bv-02-01-sukkavissatthi/)、[BV 2.2 僧残二：染心碰触](/vinaya/bv/kanda-02-sanghadisesa/bv-02-02-kayasamsagga/) 与 [BV 2.3 僧残三：染心粗话](/vinaya/bv/kanda-02-sanghadisesa/bv-02-03-dutthullavaca/)。它们是[不净行（弃罪一）](/vinaya/bv/kanda-01-parajika/bv-01-01-pathama/)的前奏。佛陀在此处设卡，就是要在“意业”（染心）刚刚转化为“身语业”的初期，将其强行阻断。
 *   **僧团和谐与防止分裂**：在 [BV 2.10 僧残十：分裂僧团](/vinaya/bv/kanda-02-sanghadisesa/bv-02-10-sanghabheda/) 与 [BV 2.11 僧残十一：同党破僧](/vinaya/bv/kanda-02-sanghadisesa/bv-02-11-bhedanuvattaka/) 中，如果有人试图制造分裂，比丘们必须对其进行三次严厉的劝阻。如果他依然固执己见，即犯僧残。这表明，**在佛陀眼中，破坏僧团的团结与和睦，其罪恶程度仅次于杀人与犯不净行。**
 
 ### 1.3 舍堕与单堕：日常生活中的微观修行
 
-如果说前两篇处理的是可能导致修道生命终结的“重病”，那么 [BV 4 舍堕篇 (Nissaggiyakaṇḍa)](/vinaya/bv/kanda-04-nissaggiya/)（30条）与 [BV 5 单堕篇 (Pācittiyakaṇḍa)](/vinaya/bv/kanda-05-pacittiya/)（92条）就是比丘日常生活的“微观管理学”。它们涵盖了衣食住行、人际沟通的方方面面，是早期佛教社团最精致的运行法则。
+如果说前两篇处理的是可能导致修道生命终结的“重病”，那么 [BV 4 舍堕篇 (Nissaggiyakaṇḍa)](/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/)（30条）与 [BV 5 单堕篇 (Pācittiyakaṇḍa)](/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/)（92条）就是比丘日常生活的“微观管理学”。它们涵盖了衣食住行、人际沟通的方方面面，是早期佛教社团最精致的运行法则。
 
 **1. 舍堕（Nissaggiya Pācittiya）：切断对物质的羁绊**
 “舍堕”意为“舍弃并堕落”。当比丘因贪求而非法获得了某些物品时，他必须先将这些物品向僧团或清净比丘“舍弃（交出）”，然后才能发露忏悔。这是一种极具智慧的心理干预机制：**通过物理上剥夺非法所得，彻底根除内心的贪爱。**
 
-*   **衣钵的极简底线**：在 [BV 4.1 迦絺那衣品 (Cīvaravagga)](/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/) 中，佛陀规定了“[舍堕一：多余布料](/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/#1-舍堕一多余布料-paṭhamakathinasikkhāpada)”与“[舍堕二：离衣过夜](/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/#2-舍堕二离衣过夜-udositasikkhāpada)”。比丘原则上只能拥有三套衣，如果得到多余的布料，最多只能存放十天。这完全断绝了出家人囤积物资的可能。在 [BV 4.3 蓄钵品 (Pattavagga)](/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/) 中，“[舍堕二十一：存多余钵](/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/#1-舍堕二十一存多余钵-pattasikkhāpada)”和“[舍堕二十二：五缀换钵](/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/#2-舍堕二十二五缀换钵-ūnapañcabandhanasikkhāpada)”规定，比丘不仅不能囤积吃饭的钵，甚至当钵只破了不到五道裂痕时，绝不允许借机向居士索要新钵。
+*   **衣钵的极简底线**：在 [BV 4.1 功德衣品 (Cīvaravagga)](/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/) 中，佛陀规定了“[舍堕一：多余布料](/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/#1-舍堕一多余布料-paṭhamakathinasikkhāpada)”与“[舍堕二：离衣过夜](/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/#2-舍堕二离衣过夜-udositasikkhāpada)”。比丘原则上只能拥有三套衣，如果得到多余的布料，最多只能存放十天。这完全断绝了出家人囤积物资的可能。在 [BV 4.3 蓄钵品 (Pattavagga)](/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/) 中，“[舍堕二十一：存多余钵](/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/#1-舍堕二十一存多余钵-pattasikkhāpada)”和“[舍堕二十二：五缀换钵](/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/#2-舍堕二十二五缀换钵-ūnapañcabandhanasikkhāpada)”规定，比丘不仅不能囤积吃饭的钵，甚至当钵只破了不到五道裂痕时，绝不允许借机向居士索要新钵。
 *   **货币与资本的防火墙**：[BV 4.2 蚕丝品 (Kosiyavagga)](/vinaya/bv/kanda-04-nissaggiya/bv-04-02-kosiya/) 中包含了著名的“[舍堕十八：接受金银](/vinaya/bv/kanda-04-nissaggiya/bv-04-02-kosiya/#8-舍堕十八接受金银-rūpiyasikkhāpada)”、“[舍堕十九：买卖金银](/vinaya/bv/kanda-04-nissaggiya/bv-04-02-kosiya/#9-舍堕十九买卖金银-rūpiyasaṃvohārasikkhāpada)”以及“[舍堕二十：交易物品](/vinaya/bv/kanda-04-nissaggiya/bv-04-02-kosiya/#10-舍堕二十交易物品-kayavikkayasikkhāpada)”。为什么绝不能碰钱？因为货币是所有世俗欲望的“通用兑换券”。一旦出家人开始积累财富、参与买卖，他们就会从“乞食者”蜕变为“资产管理者”，从而彻底失去出离心。守住不持金银的底线，就是守住了僧团不彻底世俗化的命脉。
 
 **2. 单堕（Suddhapācittiya）：言行与边界的净化**
-“单堕”即纯粹的堕罪，不需要舍弃物品，只需向另一位清净比丘发露忏悔即可。这92条学处，可以说是对治“瞋心”与“痴心”，以及维护僧俗边界的社会学指南。
+“单堕”即纯粹的堕罪，不需要舍弃物品，只需向另一位清净比丘发露忏悔即可。这92条学处，可以说是对治“嗔心”与“痴心”，以及维护僧俗边界的社会学指南。
 
 *   **语业的绝对纯洁**：[BV 5.1 妄语品 (Musāvādavagga)](/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/) 开篇即是“[单堕一：妄语](/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/#1-单堕一妄语-musāvādasikkhāpada)”、“[单堕二：恶口](/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/#2-单堕二恶口-omasavādasikkhāpada)”与“[单堕三：两舌](/vinaya/bv/kanda-05-pacittiya/bv-05-01-musavada/#3-单堕三两舌-pesuññasikkhāpada)”。在僧团中，诚实与和合是基础。任何为了利益而撒谎、为了发泄情绪而辱骂，或者为了挑拨离间而搬弄是非的行为，都会在萌芽状态被强制叫停。
 *   **对自然界与微小生命的敬畏**：佛教绝非只关心人类。在 [BV 5.2 植物品 (Bhūtagāmavagga)](/vinaya/bv/kanda-05-pacittiya/bv-05-02-bhutagama/) 中，严禁比丘破坏植物与种子；在 [BV 5.7 水生物品 (Sappāṇakavagga)](/vinaya/bv/kanda-05-pacittiya/bv-05-07-sappanaka/) 中，禁止比丘饮用或使用带有肉眼可见小虫的水。这不仅是为了培养无差别的慈悲心，更是为了向古印度社会展现一种 **无害（Ahiṃsā)** 的完美圣者姿态，绝不引起在野农夫与信众的讥嫌。
@@ -68,7 +68,7 @@ tags: [律藏, 戒律, 僧团制度, 波罗提木叉, 缘起法, 佛法寿命, �
 
 在 [比丘尼分别 (Bhikkhunivibhaṅga)](/vinaya/nv/kanda-01-parajika/) 中，我们看到了为女性出家众量身定制的规则。比丘有227条戒，比丘尼有311条戒。这在现代经常被误解为“性别歧视”或“压迫”。
 
-但如果您深入阅读比丘尼的制戒缘起，例如 [NV 1 弃罪篇 (Pārājikakaṇḍa)](/vinaya/nv/kanda-01-parajika/) 中追加的“[弃罪一：染心抚摩](/vinaya/nv/kanda-01-parajika/#1-弃罪一染心抚摩-paṭhamapārājika)”，乃至 [NV 4 单堕篇 (Pācittiyakaṇḍa)](/vinaya/nv/kanda-04-pacittiya/) 中诸如 [NV 4.2 暗夜品](/vinaya/nv/kanda-04-pacittiya/nv-04-02-andhakara/) 的“[单堕十一：暗夜私会](/vinaya/nv/kanda-04-pacittiya/nv-04-02-andhakara/#1-单堕十一暗夜私会-paṭhamasikkhāpada)”（禁止在暗处独处）或 [NV 4.7 孕妇品](/vinaya/nv/kanda-04-pacittiya/nv-04-07-gabbhini/) 的“[单堕六十一：孕妇出家](/vinaya/nv/kanda-04-pacittiya/nv-04-07-gabbhini/#1-单堕六十一孕妇出家-paṭhamasikkhāpada)”，您会发现：**绝大多数比丘尼专属戒律，都是在古印度那个对女性充满暴力与危险的野蛮社会环境下，为了保护她们的人身安全免遭侵害、避免流言蜚语而设立的保护性隔离墙。** 律藏展现的，是佛陀对女性敢于突破世俗、追求最高解脱的深切呵护与兜底保障。
+但如果您深入阅读比丘尼的制戒缘起，例如 [NV 1 弃罪篇 (Pārājikakaṇḍa)](/vinaya/nv/kanda-01-parajika/) 中追加的“[弃罪一：染心抚摩](/vinaya/nv/kanda-01-parajika/#1-弃罪一染心抚摩-paṭhamapārājika)”，乃至 [NV 4 单堕篇 (Pācittiyakaṇḍa)](/vinaya/nv/kanda-04-pacittiya/nv-04-01-lasuna/) 中诸如 [NV 4.2 暗夜品](/vinaya/nv/kanda-04-pacittiya/nv-04-02-andhakara/) 的“[单堕十一：暗夜私会](/vinaya/nv/kanda-04-pacittiya/nv-04-02-andhakara/#1-单堕十一暗夜私会-paṭhamasikkhāpada)”（禁止在暗处独处）或 [NV 4.7 孕妇品](/vinaya/nv/kanda-04-pacittiya/nv-04-07-gabbhini/) 的“[单堕六十一：孕妇出家](/vinaya/nv/kanda-04-pacittiya/nv-04-07-gabbhini/#1-单堕六十一孕妇出家-paṭhamasikkhāpada)”，您会发现：**绝大多数比丘尼专属戒律，都是在古印度那个对女性充满暴力与危险的野蛮社会环境下，为了保护她们的人身安全免遭侵害、避免流言蜚语而设立的保护性隔离墙。** 律藏展现的，是佛陀对女性敢于突破世俗、追求最高解脱的深切呵护与兜底保障。
 
 ## 2 秩序与生机：大品 (Mahāvagga) 与小品 (Cūḷavagga)
 

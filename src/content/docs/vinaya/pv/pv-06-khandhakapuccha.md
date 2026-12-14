@@ -24,7 +24,7 @@ tags: [律藏, 罪行, 受具足戒, 布萨, 雨安居, 自恣, 问答]
 4.  **自恣篇 (Pavāraṇākkhandhaka):** 有三种罪。
 5.  **皮革篇 (Cammakkhandhaka):** 有三种罪。
 6.  **药篇 (Bhesajjakkhandhaka):** 有三种罪。
-7.  **迦絺那衣篇 (Kaṭhinakkhandhaka):** 无任何罪。
+7.  **功德衣篇 (Kaṭhinakkhandhaka):** 无任何罪。
 8.  **衣篇 (Cīvarakkhandhaka):** 有三种罪。
 9.  **瞻波篇 (Campeyyakkhandhaka):** 有一种罪。
 10. **憍赏弥篇 (Kosambakakkhandhaka):** 有一种罪。

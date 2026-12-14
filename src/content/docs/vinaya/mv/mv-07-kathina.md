@@ -7,7 +7,7 @@ vagga: "Mahāvaggapāḷi"
 reference: "MV 7, 306-325"
 curator: "True-Dhamma.com"
 version: "2"
-tags: [律藏, 大品, 功德衣, 迦絺那衣, 僧团制度, 安居, 特权]
+tags: [律藏, 大品, 功德衣, 僧团制度, 安居, 特权]
 ---
 
 > [!abstract] AI 导读

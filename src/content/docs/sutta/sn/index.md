@@ -101,7 +101,7 @@ tags: [相应部, 尼柯耶, 缘起, 五蕴, 六处, 四圣谛, 菩提分法]
 
 ### 4.1 燃烧的六处与毒蛇之喻
 
-我们在哪里体验世界？就在**六处**（眼、耳、鼻、舌、身、意）。在 SN 35 六处相应 (Saḷāyatanasaṃyutta) 中，最震撼的莫过于 [SN 35.28 六处燃烧 (Ādittasutta)](/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-23-32-sabba/#6-sn-3528-六处燃烧-ādittasutta)，这是最著名的一部《燃烧经》。佛陀指出：眼在燃烧，色在燃烧，眼识在燃烧。被什么燃烧？被贪、瞋、痴之火燃烧，被生老病死之火燃烧。
+我们在哪里体验世界？就在**六处**（眼、耳、鼻、舌、身、意）。在 SN 35 六处相应 (Saḷāyatanasaṃyutta) 中，最震撼的莫过于 [SN 35.28 六处燃烧 (Ādittasutta)](/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-23-32-sabba/#6-sn-3528-六处燃烧-ādittasutta)，这是最著名的一部《燃烧经》。佛陀指出：眼在燃烧，色在燃烧，眼识在燃烧。被什么燃烧？被贪、嗔、痴之火燃烧，被生老病死之火燃烧。
 
 为了说明六处的危险，在 [SN 35.238-248 毒蛇品 (Āsīvisavagga)](/sutta/sn/vagga-4-salayatana/samyutta-35-salayatana/sn-35-238-248-asivisa/) 中，佛陀将四大比作四条毒蛇，六内处比作空虚的村落，六外处比作劫掠的盗贼。修行者必须像逃亡者一样，不为沿途幻象停留，直奔涅槃彼岸。
 

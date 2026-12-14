@@ -40,7 +40,7 @@ export const sidebarVA =[
         label: 'BV 4 舍堕篇 (Nissaggiyakaṇḍa)',
         collapsed: true,
         items:[
-          { label: 'BV 4.1 迦絺那衣品 (Cīvaravagga)', link: '/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/' },
+          { label: 'BV 4.1 功德衣品 (Cīvaravagga)', link: '/vinaya/bv/kanda-04-nissaggiya/bv-04-01-civara/' },
           { label: 'BV 4.2 蚕丝品 (Kosiyavagga)', link: '/vinaya/bv/kanda-04-nissaggiya/bv-04-02-kosiya/' },
           { label: 'BV 4.3 蓄钵品 (Pattavagga)', link: '/vinaya/bv/kanda-04-nissaggiya/bv-04-03-patta/' },
         ]

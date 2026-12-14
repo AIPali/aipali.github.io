@@ -7,7 +7,7 @@ vagga: "Parivārapāḷi"
 reference: "PV 16, 403-416"
 curator: "True-Dhamma.com"
 version: "2"
-tags: [功德衣, 迦絺那衣, 律, 僧伽, 比丘, 衣物, 戒律, 羯磨]
+tags: [功德衣, 律, 僧伽, 比丘, 衣物, 戒律, 羯磨]
 ---
 
 > [!abstract] AI 导读

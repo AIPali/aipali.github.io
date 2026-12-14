@@ -560,7 +560,7 @@ tags: [三皈依, 十学处, 慈心, 护卫经, 缘起, 功德回向]
 > 四无碍解与八解脱，声闻波罗蜜，\
 > Paṭisambhidā vimokkhā ca, yā ca sāvakapāramī;
 > 
-> 独觉的智慧，乃至诸佛的境界，这一切都能借由这份善业而获得。\
+> 独觉佛的智慧，乃至诸佛的境界，这一切都能借由这份善业而获得。\
 > Paccekabodhi buddhabhūmi, sabbametena labbhati.
 > 
 > 如此积累功德，能够带来广大的果报与利益；\
